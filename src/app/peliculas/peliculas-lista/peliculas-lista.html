@@ -1,0 +1,12 @@
+<section>
+  <h2>Listado de Películas</h2>
+
+  @for (p of peliculasSignal(); track p.id) {
+    <article class="card">
+      <h3>{{ p.titulo }} ({{ p.anio }})</h3>
+      <p><strong>Género:</strong> {{ p.genero }}</p>
+      <p>{{ p.descripcion }}</p>
+      <a [routerLink]="['/peliculas', p.id]">Ver detalle</a>
+    </article>
+  }
+</section>

@@ -1,0 +1,13 @@
+@if (pelicula) {
+  <section>
+    <h2>{{ pelicula.titulo }} ({{ pelicula.anio }})</h2>
+    <p><strong>Género:</strong> {{ pelicula.genero }}</p>
+    <p>{{ pelicula.descripcion }}</p>
+    <a routerLink="/peliculas">← Volver al listado</a>
+  </section>
+} @else {
+  <section>
+    <p>Película no encontrada.</p>
+    <a routerLink="/peliculas">← Volver al listado</a>
+  </section>
+}
